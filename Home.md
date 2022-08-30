@@ -9,3 +9,5 @@ Exemplos de receitas do site:
 [Bolo de Cenoura com Cobertura de Chocolate](https://www.melhorreceita.com.br/receita/bolo-de-cenoura-com-cobertura-de-chocolate/)
 
 [Donuts (Receita Americana)](https://www.melhorreceita.com.br/receita/donuts-receita-americana/)
+
+[Quais são os principais doces de festas?](https://www.melhorreceita.com.br/quais-sao-os-principais-doces-de-festas/)
